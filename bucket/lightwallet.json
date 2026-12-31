@@ -1,16 +1,16 @@
 {
-  "version": "0.31.1",
+  "version": "0.31.2",
   "description": "Self-custody crypto wallet",
   "homepage": "https://lightwallet.dev",
   "license": "Proprietary",
   "notes": [
-    "New look in graphite. Scroll up on the overview for the big card with your balance, and pick from 12 new card designs. The balance stays readable on every card, and cards, Send and Receive open faster.",
+    "Send, Receive and the other buttons work in the normal view again, without pulling out the big card. Going back to the overview shows the whole card and every button in its place.",
     "Your wallets are in %LOCALAPPDATA%\\LightWallet. They stay there when you update or uninstall."
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/rotkohl69/scoop-lightwallet/releases/download/v0.31.1/lightwallet-0.31.1-windows-x64.zip",
-      "hash": "a26350562fcce8b249a2041b77b3ed09859f64942c10fb899fb64733365530d2"
+      "url": "https://github.com/rotkohl69/scoop-lightwallet/releases/download/v0.31.2/lightwallet-0.31.2-windows-x64.zip",
+      "hash": "d0497718beb6945cccfaae3970889c300261509b7705a036ef7e2fd65af53579"
     }
   },
   "shortcuts": [
