@@ -1,0 +1,22 @@
+{
+  "version": "0.31.1",
+  "description": "Self-custody crypto wallet",
+  "homepage": "https://lightwallet.dev",
+  "license": "Proprietary",
+  "notes": [
+    "New: New look in graphite. Scroll up on the overview for the big card with your balance, and pick from 12 new card designs. The balance stays readable on every card, and cards, Send and Receive open faster.",
+    "Your wallets are in %LOCALAPPDATA%\\LightWallet. Scoop never touches them, also when you uninstall."
+  ],
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/rotkohl69/scoop-lightwallet/releases/download/v0.31.1/lightwallet-0.31.1-windows-x64.zip",
+      "hash": "a26350562fcce8b249a2041b77b3ed09859f64942c10fb899fb64733365530d2"
+    }
+  },
+  "shortcuts": [
+    [
+      "LightWallet.exe",
+      "Light Wallet"
+    ]
+  ]
+}
