@@ -4,8 +4,8 @@
   "homepage": "https://lightwallet.dev",
   "license": "Proprietary",
   "notes": [
-    "New: New look in graphite. Scroll up on the overview for the big card with your balance, and pick from 12 new card designs. The balance stays readable on every card, and cards, Send and Receive open faster.",
-    "Your wallets are in %LOCALAPPDATA%\\LightWallet. Scoop never touches them, also when you uninstall."
+    "New look in graphite. Scroll up on the overview for the big card with your balance, and pick from 12 new card designs. The balance stays readable on every card, and cards, Send and Receive open faster.",
+    "Your wallets are in %LOCALAPPDATA%\\LightWallet. They stay there when you update or uninstall."
   ],
   "architecture": {
     "64bit": {

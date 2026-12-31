@@ -4,8 +4,8 @@
   "homepage": "https://lightwallet.dev",
   "license": "Proprietary",
   "notes": [
-    "New: The first Light Wallet Dev for Windows. It has everything from 0.31.1 and its own wallets.",
-    "Your wallets are in %LOCALAPPDATA%\\LightWallet Dev. Scoop never touches them, also when you uninstall."
+    "The first Light Wallet Dev for Windows. It has everything from 0.31.1 and its own wallets.",
+    "Your wallets are in %LOCALAPPDATA%\\LightWallet Dev. They stay there when you update or uninstall."
   ],
   "architecture": {
     "64bit": {
