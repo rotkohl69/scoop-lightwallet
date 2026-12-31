@@ -1,0 +1,22 @@
+{
+  "version": "0.31.1-dev.20261231.1355",
+  "description": "Self-custody crypto wallet: the newest development build, with its own wallets",
+  "homepage": "https://lightwallet.dev",
+  "license": "Proprietary",
+  "notes": [
+    "New: The first Light Wallet Dev for Windows. It has everything from 0.31.1 and its own wallets.",
+    "Your wallets are in %LOCALAPPDATA%\\LightWallet Dev. Scoop never touches them, also when you uninstall."
+  ],
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/rotkohl69/scoop-lightwallet/releases/download/dev-20261231.1355/lightwallet-dev-0.31.1-dev.20261231.1355-windows-x64.zip",
+      "hash": "b81c0eec751b0bcb89e71d60235f870ce78b73232f8f798e0cc159044ed097c5"
+    }
+  },
+  "shortcuts": [
+    [
+      "LightWalletDev.exe",
+      "Light Wallet Dev"
+    ]
+  ]
+}
