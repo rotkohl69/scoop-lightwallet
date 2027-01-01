@@ -1,16 +1,16 @@
 {
-  "version": "0.31.1-dev.20261231.1355",
+  "version": "0.31.2-dev.20270101.1246",
   "description": "Self-custody crypto wallet: the newest development build, with its own wallets",
   "homepage": "https://lightwallet.dev",
   "license": "Proprietary",
   "notes": [
-    "The first Light Wallet Dev for Windows. It has everything from 0.31.1 and its own wallets.",
+    "Everything from 0.31.2: the buttons on the overview work in the compact view, and coming back shows the whole card with every button in its place.",
     "Your wallets are in %LOCALAPPDATA%\\LightWallet Dev. They stay there when you update or uninstall."
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/rotkohl69/scoop-lightwallet/releases/download/dev-20261231.1355/lightwallet-dev-0.31.1-dev.20261231.1355-windows-x64.zip",
-      "hash": "b81c0eec751b0bcb89e71d60235f870ce78b73232f8f798e0cc159044ed097c5"
+      "url": "https://github.com/rotkohl69/scoop-lightwallet/releases/download/dev-20270101.1246/lightwallet-dev-0.31.2-dev.20270101.1246-windows-x64.zip",
+      "hash": "cae70837db634f465a60b8fab1c62a704c15b58a897c5edc38e0ea77e1d509d2"
     }
   },
   "shortcuts": [
