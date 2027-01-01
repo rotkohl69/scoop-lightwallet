@@ -1,16 +1,16 @@
 {
-  "version": "0.31.2-dev.20270101.1246",
+  "version": "0.31.2-dev.20270101.1527",
   "description": "Self-custody crypto wallet: the newest development build, with its own wallets",
   "homepage": "https://lightwallet.dev",
   "license": "Proprietary",
   "notes": [
-    "Everything from 0.31.2: the buttons on the overview work in the compact view, and coming back shows the whole card with every button in its place.",
+    "Monero (XMR) on Ledger wallets: add it with Add coins, receive, and send.",
     "Your wallets are in %LOCALAPPDATA%\\LightWallet Dev. They stay there when you update or uninstall."
   ],
   "architecture": {
     "64bit": {
-      "url": "https://github.com/rotkohl69/scoop-lightwallet/releases/download/dev-20270101.1246/lightwallet-dev-0.31.2-dev.20270101.1246-windows-x64.zip",
-      "hash": "cae70837db634f465a60b8fab1c62a704c15b58a897c5edc38e0ea77e1d509d2"
+      "url": "https://github.com/rotkohl69/scoop-lightwallet/releases/download/dev-20270101.1527/lightwallet-dev-0.31.2-dev.20270101.1527-windows-x64.zip",
+      "hash": "a5e11fc80b8adf963605f947166dcc677be393562bd24cab34ea9f8c0f8e0929"
     }
   },
   "shortcuts": [
